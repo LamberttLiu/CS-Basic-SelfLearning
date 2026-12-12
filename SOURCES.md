@@ -13,6 +13,7 @@
 | 12 二叉树线索化 | 历史笔记参考王道课程。线索化规则和复杂度核对 Gordon College CS321 的 Threaded Binary Trees 讲义。图 49—64 均有 Lambertt Liu 署名，最早收入仓库于提交 `5b84097` | 重写三种线索化和六种查询，新增独立 C11 示例。核对 2056 种树形，保留原有 19 处图片链接和顺序 |
 | 15 二叉排序树 BST 与平衡二叉树 AVL | 历史笔记参考王道课程。AVL 高度界、旋转及删除回溯参见 [Cornell CS 2112](https://www.cs.cornell.edu/courses/cs2112/2021fa/lectures/avl/)。图 88—107 沿用历史提交 `5b84097` 中的 Lambertt Liu 署名插图 | 补齐 AVL 删除和可运行的 BST、AVL 示例，修正左旋的指针方向。20 处原图链接及顺序均已核对 |
 | 16 红黑树 | 历史笔记参考王道课程。删除修复核对 [Gustavus Adolphus College 讲义](https://homepages.gac.edu/~sskulrat/Courses/2014F-375/lectures/ds7.pdf)。沿用本地图 108、109、111—116 和 Wikimedia Commons 旋转动图，具体署名与授权待核实 | 补充黑高推导、删除手推、C11 示例和测试入口。9 处图片引用与顺序保持原样。JavaScript 转写验证通过，C 编译待复验 |
+| 17 B树、B+树 | 历史笔记参考王道课程与原文所列小林 coding。核对 [OpenDSA](https://opendsa-server.cs.vt.edu/ODSA/Books/eu/cs330/spring-2025/EU-CS330/html/BTree.html) 和 [MySQL 8.0](https://dev.mysql.com/doc/refman/8.0/en/innodb-physical-structure.html) | 依原图采用子树最大键索引，修正孩子数与下溢条件。保留 14 处原图链接及顺序，素材授权待核实。五阶 B 树增删及静态 B+ 树查询通过 JavaScript 转写检查，C11 编译待复验 |
 | 25 排序算法概要、冒泡排序 | 历史笔记参考王道课程及旧版所列腾讯云排序文章；本次核对 NIST bubble sort 条目 | 已重写讲解、补充手推表格，保留原有插图与动图链接，素材逐项来源仍待核实；正文与源文件使用同一 C 实现，已完成编译与边界检查；未对旧素材追加原创声明 |
 | 26 插入排序 | 历史学习笔记参考王道课程，并引用力扣 147 题；本次核对 NIST insertion sort 条目 | 已重写四种实现的讲解、补充手推表格，保留原有插图与动图链接，素材逐项来源仍待核实；正文代码与源文件一致，四种实现已编译并完成边界检查，链表另核对结点保留和相等值次序 |
 | 27 希尔排序 | 历史学习笔记参考王道课程；本次核对 NIST Shell sort 条目及 Stewart Weiss 的排序课程讲义 | 已补齐分组过程、下标与暂存约定，限定折半增量序列的复杂度结论；正文与源文件实现一致，编译及边界检查通过；原有 6 个图片和动图链接原样保留，素材逐项来源仍待核实 |
